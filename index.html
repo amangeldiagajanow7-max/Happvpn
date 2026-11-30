@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="tk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happ VPN - Türkmenistan</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  body {
+    background: #0f172a;
+    color: #e2e8f0;
+    line-height: 1.6;
+  }
+  header {
+    background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+    padding: 30px 20px;
+    text-align: center;
+  }
+  header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+  }
+  header p {
+    color: #bfdbfe;
+    font-size: 16px;
+  }
+  .container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+  }
+  .about {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    text-align: center;
+  }
+  .about h2 {
+    color: #60a5fa;
+    margin-bottom: 12px;
+    font-size: 24px;
+  }
+  .plans {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+  }
+  .plan {
+    background: #1e293b;
+    border: 2px solid #334155;
+    border-radius: 15px;
+    padding: 30px 20px;
+    text-align: center;
+    transition: 0.3s;
+  }
+  .plan:hover {
+    border-color: #3b82f6;
+    transform: translateY(-5px);
+  }
+  .plan.popular {
+    border-color: #3b82f6;
+    background: #1e3a5f;
+  }
+  .plan h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #93c5fd;
+  }
+  .plan .price {
+    font-size: 40px;
+    font-weight: bold;
+    color: #22c55e;
+    margin-bottom: 5px;
+  }
+  .plan .price span {
+    font-size: 18px;
+    color: #94a3b8;
+  }
+  .plan ul {
+    list-style: none;
+    margin: 20px 0;
+    text-align: left;
+  }
+  .plan ul li {
+    padding: 6px 0;
+    color: #cbd5e1;
+  }
+  .plan ul li::before {
+    content: "✓ ";
+    color: #22c55e;
+    font-weight: bold;
+  }
+  .btn {
+    display: inline-block;
+    background: #3b82f6;
+    color: #fff;
+    padding: 14px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+  }
+  .btn:hover {
+    background: #2563eb;
+  }
+  .contact {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+  }
+  .contact h2 {
+    color: #60a5fa;
+    margin-bottom: 20px;
+  }
+  .contact-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+  .contact-item {
+    background: #0f172a;
+    padding: 15px 25px;
+    border-radius: 10px;
+    border: 1px solid #334155;
+    min-width: 180px;
+  }
+  .contact-item .label {
+    font-size: 14px;
+    color: #94a3b8;
+    margin-bottom: 5px;
+  }
+  .contact-item .id {
+    font-size: 18px;
+    font-weight: bold;
+    color: #22c55e;
+    cursor: pointer;
+  }
+  .contact-item .id:hover {
+    text-decoration: underline;
+  }
+  footer {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+    font-size: 14px;
+  }
+  .toast {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%) translateY(100px);
+    background: #22c55e;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    opacity: 0;
+    transition: 0.4s;
+    z-index: 999;
+  }
+  .toast.show {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🔒 Happ VPN</h1>
+  <p>Türkmenistanda iň çalt we howpsuz VPN</p>
+</header>
+
+<div class="container">
+
+  <div class="about">
+    <h2>Happ VPN näme üçin?</h2>
+    <p>Çalt, howpsuz we hiç hili çäklendirmesiz. Islendik web saýta girip bilersiň, wideo görip bilersiň, oýunlary oýnap bilersiň — hemme zat çalt işleýär!</p>
+  </div>
+
+  <div class="plans">
+    <div class="plan">
+      <h3>Hepdelik</h3>
+      <div class="price">25 <span>TMT</span></div>
+      <ul>
+        <li>7 günlük ulanmak</li>
+        <li>Çalt serwerler</li>
+        <li>Çäklendirmesiz internet</li>
+        <li>Telefon + kompýuter</li>
+      </ul>
+      <a href="#contact" class="btn">Sargyt et</a>
+    </div>
+
+    <div class="plan popular">
+      <h3>Aýlyk ⭐</h3>
+      <div class="price">70 <span>TMT</span></div>
+      <ul>
+        <li>30 günlük ulanmak</li>
+        <li>Iň çalt serwerler</li>
+        <li>Çäklendirmesiz internet</li>
+        <li>Telefon + kompýuter</li>
+        <li>Iň gowy baha</li>
+      </ul>
+      <a href="#contact" class="btn">Sargyt et</a>
+    </div>
+  </div>
+
+  <div class="contact" id="contact">
+    <h2>📞 Habarlaşmak üçin</h2>
+    <p style="color:#94a3b8; margin-bottom:20px;">Sargyt etmek üçin aşakdaky programmalardan biri bilen ýaz:</p>
+    <div class="contact-list">
+      <div class="contact-item">
+        <div class="label">Imo</div>
+        <div class="id" onclick="copyId('gorder77')">gorder77</div>
+      </div>
+      <div class="contact-item">
+        <div class="label">Link</div>
+        <div class="id" onclick="copyId('gorder7')">gorder7</div>
+      </div>
+      <div class="contact-item">
+        <div class="label">Telegram</div>
+        <div class="id" onclick="copyId('gorder777')">gorder777</div>
+      </div>
+    </div>
+    <p style="color:#64748b; font-size:14px; margin-top:20px;">ID-ni basyp copy edip bilersiň</p>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Happ VPN Türkmenistan. Ähli hukuklar goralan.
+</footer>
+
+<div class="toast" id="toast">✅ Copy edildi!</div>
+
+<script>
+  function copyId(id) {
+    navigator.clipboard.writeText(id).then(function() {
+      var toast = document.getElementById('toast');
+      toast.textContent = '✅ "' + id + '" copy edildi!';
+      toast.classList.add('show');
+      setTimeout(function() {
+        toast.classList.remove('show');
+      }, 2000);
+    });
+  }
+</script>
+
+</body>
+</html>
